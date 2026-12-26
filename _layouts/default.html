@@ -6,7 +6,12 @@
 <link rel="stylesheet" href="/style.css">
 {% if page.mathjax %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>{% endif %}
 <header><div class="wrap"><a class="brand" href="/index.html">Suraj Powar</a>
-<nav aria-label="Main"><a href="/index.html"{% if page.title == 'About' %} aria-current="page"{% endif %}>About</a><a href="/publications.html"{% if page.title == 'Publications' %} aria-current="page"{% endif %}>Publications</a><a href="/blogs.html"{% if page.title == 'Blogs' or page.layout == 'post' %} aria-current="page"{% endif %}>Blogs</a><a href="/research.html"{% if page.title == 'Research' %} aria-current="page"{% endif %}>Research</a><a href="/teaching.html"{% if page.title == 'Teaching' %} aria-current="page"{% endif %}>Teaching</a><a href="/cv.html"{% if page.title == 'CV' %} aria-current="page"{% endif %}>CV</a></nav></div></header>
+<nav aria-label="Main"><a href="/index.html"{% if page.title == 'About' %} aria-current="page"{% endif %}>About</a><a href="/publications.html"{% if page.title == 'Publications' %} aria-current="page"{% endif %}>Publications</a><a href="/blogs.html"{% if page.title == 'Blogs' or page.layout == 'post' %} aria-current="page"{% endif %}>Blogs</a><a href="/research.html"{% if page.title == 'Research' %} aria-current="page"{% endif %}>Research</a><a href="/teaching.html"{% if page.title == 'Teaching' %} aria-current="page"{% endif %}>Teaching</a><a href="/cv.html"{% if page.title == 'CV' %} aria-current="page"{% endif %}>CV</a><a href="/contact.html"
+   {% if page.title == 'Contact' %}
+   aria-current="page"
+   {% endif %}>
+   Contact
+</a></nav></div></header>
 <main>{{ content }}</main>
 <footer><div class="wrap"><span>Suraj Powar</span><a href="https://github.com/surajpowar">GitHub / surajpowar</a></div></footer>
 </html>
