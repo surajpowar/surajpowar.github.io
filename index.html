@@ -2,4 +2,76 @@
 layout: default
 title: About
 ---
-<h1>About</h1>
+
+<style>
+  main {
+    width: min(1080px, 92%);
+    margin: auto;
+  }
+
+  .profile {
+    display: grid;
+    grid-template-columns: 54% 1fr;
+    gap: 40px;
+    align-items: start;
+    padding: 30px 0;
+  }
+
+  .portrait img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .bio {
+    color: #dee8f5;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .bio h1 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+
+  .bio a {
+    color: #80caff;
+  }
+
+  /* Mobile layout */
+  @media (max-width: 720px) {
+    .profile {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+</style>
+
+<div class="profile">
+
+  <div class="portrait">
+    <img src="/assets/suraj.jpg" alt="Suraj Powar">
+  </div>
+
+  <div class="bio">
+    <h1>About Me</h1>
+
+    <p>
+      <!-- Write your introduction here -->
+    </p>
+
+    <p>
+      <!-- Write your research interests here -->
+    </p>
+
+    <p>
+      <!-- Write anything else about yourself here -->
+    </p>
+
+  </div>
+
+</div>
