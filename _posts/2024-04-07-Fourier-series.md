@@ -116,8 +116,6 @@ plt.legend()
 plt.show()
 ```
 
-[Download the Python script](/fourier_series.py)
-
 ## Output
 
 ![Fourier Series Approximation](/assets/fourier.png)
